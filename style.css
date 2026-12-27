@@ -1,0 +1,99 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: #eef2f5;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.music-container {
+  background-color: #ffffff;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  padding: 30px;
+  width: 350px;
+  text-align: center;
+}
+
+.music-info h2 {
+  font-size: 1.4rem;
+  color: #333;
+  margin-bottom: 5px;
+}
+
+.music-info h4 {
+  font-size: 1rem;
+  color: #777;
+  margin-bottom: 20px;
+}
+
+.progress-container {
+  background: #e0e0e0;
+  border-radius: 5px;
+  cursor: pointer;
+  margin: 10px 0;
+  height: 6px;
+  width: 100%;
+}
+
+.progress {
+  background-color: #6c5ce7;
+  border-radius: 5px;
+  height: 100%;
+  width: 0%;
+  transition: width 0.1s linear;
+}
+
+.time-container {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.8rem;
+  color: #666;
+  margin-bottom: 15px;
+}
+
+.navigation {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.action-btn {
+  background: none;
+  border: none;
+  color: #6c5ce7;
+  font-size: 1.5rem;
+  cursor: pointer;
+  padding: 10px;
+  margin: 0 10px;
+  transition: transform 0.2s;
+}
+
+.action-btn:hover {
+  transform: scale(1.15);
+}
+
+.action-btn-big {
+  font-size: 2rem;
+}
+
+.volume-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.volume-container input {
+  cursor: pointer;
+}
